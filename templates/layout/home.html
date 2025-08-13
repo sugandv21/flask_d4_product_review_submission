@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+{% block title %}Home | Product Review{% endblock %}
+
+{% block content %}
+<div class="text-center mt-5">
+    <h1>Welcome to Our Product Review Page!</h1>
+    <p class="lead">Share your thoughts about our products.</p>
+    <a href="{{ url_for('review') }}" class="btn btn-primary">Write a Review</a>
+</div>
+{% endblock %}
